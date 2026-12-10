@@ -1,0 +1,12 @@
+[project]
+name = "algorithm-explanation"
+version = "0.1.0"
+description = "Interaktywne tutoriale (marimo + PyTorch) objaśniające algorytmy używane w LLM"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "marimo>=0.9",
+    "torch>=2.2",
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+]
